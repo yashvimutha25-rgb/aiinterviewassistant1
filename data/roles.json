@@ -1,0 +1,148 @@
+{
+  "roles": [
+    {
+      "id": "software-engineer",
+      "title": "Software Engineer",
+      "aliases": ["Software Developer", "Full Stack Developer", "Backend Developer", "Frontend Developer"],
+      "skills": ["JavaScript", "Python", "Data Structures", "Algorithms", "System Design", "SQL", "Git", "REST APIs", "OOP", "Testing"],
+      "difficulty_curve": {
+        "basic": ["JavaScript", "HTML/CSS", "Python basics", "Data Structures basics"],
+        "intermediate": ["System Design", "APIs", "Database Design", "OOP"],
+        "advanced": ["Distributed Systems", "Microservices", "Performance Optimization", "Security"]
+      },
+      "question_types": ["technical", "behavioral", "system-design", "coding"],
+      "default_questions": [
+        {"difficulty": "basic", "type": "technical", "question": "Explain the difference between let, const, and var in JavaScript."},
+        {"difficulty": "basic", "type": "technical", "question": "What is the time complexity of binary search?"},
+        {"difficulty": "intermediate", "type": "system-design", "question": "Design a URL shortening service like TinyURL."},
+        {"difficulty": "intermediate", "type": "technical", "question": "Explain how REST APIs work and their key principles."},
+        {"difficulty": "advanced", "type": "system-design", "question": "Design a real-time chat application that supports millions of users."},
+        {"difficulty": "advanced", "type": "technical", "question": "How would you handle database sharding and replication in a distributed system?"},
+        {"difficulty": "basic", "type": "behavioral", "question": "Tell me about a challenging project you worked on."},
+        {"difficulty": "intermediate", "type": "behavioral", "question": "Describe a time you had to resolve a conflict within your team."}
+      ]
+    },
+    {
+      "id": "data-analyst",
+      "title": "Data Analyst",
+      "aliases": ["Data Analyst", "Business Analyst", "BI Analyst"],
+      "skills": ["SQL", "Python", "Excel", "Statistics", "Data Visualization", "Tableau", "Power BI", "R", "A/B Testing", "ETL"],
+      "difficulty_curve": {
+        "basic": ["Excel", "SQL basics", "Statistics basics", "Data cleaning"],
+        "intermediate": ["Python pandas", "Data visualization", "A/B Testing", "Hypothesis testing"],
+        "advanced": ["ML pipelines", "Big data tools", "Statistical modeling", "Data warehousing"]
+      },
+      "question_types": ["technical", "behavioral", "case-study", "analytical"],
+      "default_questions": [
+        {"difficulty": "basic", "type": "technical", "question": "What is the difference between a LEFT JOIN and an INNER JOIN in SQL?"},
+        {"difficulty": "basic", "type": "technical", "question": "Explain the difference between mean, median, and mode."},
+        {"difficulty": "intermediate", "type": "analytical", "question": "How would you analyze a marketing campaign's performance using A/B testing?"},
+        {"difficulty": "intermediate", "type": "case-study", "question": "You notice website traffic dropped 20% this week. How do you investigate?"},
+        {"difficulty": "advanced", "type": "technical", "question": "How would you design a data pipeline for real-time analytics?"},
+        {"difficulty": "advanced", "type": "case-study", "question": "Build a churn prediction model for a SaaS company. Walk through your approach."},
+        {"difficulty": "basic", "type": "behavioral", "question": "Describe a time you used data to solve a business problem."}
+      ]
+    },
+    {
+      "id": "product-manager",
+      "title": "Product Manager",
+      "aliases": ["Product Manager", "Product Owner", "Technical PM"],
+      "skills": ["Product Strategy", "User Research", "A/B Testing", "Roadmapping", "Stakeholder Management", "Data Analysis", "Agile", "Wireframing"],
+      "difficulty_curve": {
+        "basic": ["Product lifecycle", "User stories", "Prioritization", "Stakeholder basics"],
+        "intermediate": ["Roadmapping", "User research", "A/B Testing design", "Metrics definition"],
+        "advanced": ["Go-to-market strategy", "P&L management", "Platform strategy", "Org influence"]
+      },
+      "question_types": ["behavioral", "strategic", "case-study", "product-sense"],
+      "default_questions": [
+        {"difficulty": "basic", "type": "product-sense", "question": "How would you prioritize features for a new product launch?"},
+        {"difficulty": "basic", "type": "behavioral", "question": "Tell me about a product you successfully launched."},
+        {"difficulty": "intermediate", "type": "case-study", "question": "Design a feature to improve user engagement for a music streaming app."},
+        {"difficulty": "intermediate", "type": "strategic", "question": "How would you measure the success of a new feature?"},
+        {"difficulty": "advanced", "type": "strategic", "question": "A competitor just launched a similar feature. How do you respond strategically?"},
+        {"difficulty": "advanced", "type": "case-study", "question": "Walk through how you'd develop a product strategy for entering a new market."},
+        {"difficulty": "basic", "type": "behavioral", "question": "Describe a time you influenced a decision without direct authority."}
+      ]
+    },
+    {
+      "id": "sales-executive",
+      "title": "Sales Executive",
+      "aliases": ["Sales Executive", "Account Executive", "Sales Development Rep"],
+      "skills": ["Sales Process", "CRM", "Negotiation", "Cold Outreach", "Pipeline Management", "Closing", "Communication", "Product Knowledge"],
+      "difficulty_curve": {
+        "basic": ["Sales basics", "CRM usage", "Cold calling", "Email outreach"],
+        "intermediate": ["Negotiation", "Pipeline management", "Consultative selling", "Deal structuring"],
+        "advanced": ["Enterprise sales", "Strategic partnerships", "Revenue forecasting", "Team leadership"]
+      },
+      "question_types": ["behavioral", "situational", "sales-scenario"],
+      "default_questions": [
+        {"difficulty": "basic", "type": "behavioral", "question": "Describe your sales process from prospecting to closing."},
+        {"difficulty": "basic", "type": "sales-scenario", "question": "How would you handle a prospect who says they're not interested?"},
+        {"difficulty": "intermediate", "type": "situational", "question": "A key deal is about to fall through. What steps do you take?"},
+        {"difficulty": "intermediate", "type": "sales-scenario", "question": "How would you approach upselling to an existing customer?"},
+        {"difficulty": "advanced", "type": "situational", "question": "You're entering a new territory with no existing relationships. How do you build pipeline?"},
+        {"difficulty": "basic", "type": "behavioral", "question": "Tell me about your most successful sale and how you achieved it."}
+      ]
+    },
+    {
+      "id": "hr-generalist",
+      "title": "HR Generalist",
+      "aliases": ["HR Generalist", "HR Manager", "People Operations"],
+      "skills": ["Recruitment", "Employee Relations", "Compliance", "Benefits Admin", "Performance Management", "Onboarding", "HRIS", "Conflict Resolution"],
+      "difficulty_curve": {
+        "basic": ["Recruitment basics", "Onboarding", "HR compliance", "Employee records"],
+        "intermediate": ["Employee relations", "Performance management", "Benefits administration", "Training"],
+        "advanced": ["HR strategy", "Org design", "Change management", "Executive coaching"]
+      },
+      "question_types": ["behavioral", "situational", "hr-scenario"],
+      "default_questions": [
+        {"difficulty": "basic", "type": "behavioral", "question": "How do you ensure a smooth onboarding process for new hires?"},
+        {"difficulty": "basic", "type": "hr-scenario", "question": "An employee comes to you with a complaint about their manager. How do you handle it?"},
+        {"difficulty": "intermediate", "type": "situational", "question": "How would you improve employee retention in a department with high turnover?"},
+        {"difficulty": "intermediate", "type": "hr-scenario", "question": "Two employees have a conflict that's affecting team morale. What do you do?"},
+        {"difficulty": "advanced", "type": "behavioral", "question": "Describe a time you led a major organizational change."},
+        {"difficulty": "basic", "type": "behavioral", "question": "Tell me about your experience with performance review processes."}
+      ]
+    },
+    {
+      "id": "marketing-manager",
+      "title": "Marketing Manager",
+      "aliases": ["Marketing Manager", "Growth Marketer", "Brand Manager"],
+      "skills": ["Digital Marketing", "Content Strategy", "SEO", "Social Media", "Analytics", "Campaign Management", "Brand Strategy", "Marketing Automation"],
+      "difficulty_curve": {
+        "basic": ["Marketing fundamentals", "Social media basics", "Content creation", "SEO basics"],
+        "intermediate": ["Campaign management", "Marketing analytics", "Growth strategies", "Marketing automation"],
+        "advanced": ["Brand strategy", "Marketing P&L", "Go-to-market planning", "Team leadership"]
+      },
+      "question_types": ["behavioral", "strategic", "case-study", "marketing-scenario"],
+      "default_questions": [
+        {"difficulty": "basic", "type": "behavioral", "question": "Describe a successful marketing campaign you managed."},
+        {"difficulty": "basic", "type": "marketing-scenario", "question": "How do you measure the ROI of a marketing campaign?"},
+        {"difficulty": "intermediate", "type": "strategic", "question": "Our customer acquisition cost is rising. How would you investigate and address this?"},
+        {"difficulty": "intermediate", "type": "case-study", "question": "Plan a go-to-market strategy for a new SaaS product."},
+        {"difficulty": "advanced", "type": "strategic", "question": "How would you build a brand from scratch in a competitive market?"},
+        {"difficulty": "basic", "type": "behavioral", "question": "How do you stay updated on the latest marketing trends and tools?"}
+      ]
+    },
+    {
+      "id": "designer",
+      "title": "Designer",
+      "aliases": ["UI Designer", "UX Designer", "Product Designer", "Visual Designer"],
+      "skills": ["UI Design", "UX Research", "Figma", "Design Systems", "Prototyping", "User Testing", "Typography", "Visual Design", "Interaction Design"],
+      "difficulty_curve": {
+        "basic": ["Design fundamentals", "Typography", "Color theory", "Figma basics"],
+        "intermediate": ["UX research", "Prototyping", "Design systems", "User testing"],
+        "advanced": ["Design strategy", "Design operations", "Cross-functional leadership", "Innovation"]
+      },
+      "question_types": ["technical", "behavioral", "case-study", "portfolio-review"],
+      "default_questions": [
+        {"difficulty": "basic", "type": "technical", "question": "Walk me through your design process from research to final delivery."},
+        {"difficulty": "basic", "type": "behavioral", "question": "Tell me about a design project you're most proud of."},
+        {"difficulty": "intermediate", "type": "case-study", "question": "Redesign the checkout flow for an e-commerce app. Walk through your approach."},
+        {"difficulty": "intermediate", "type": "technical", "question": "How do you balance user needs with business requirements in your designs?"},
+        {"difficulty": "advanced", "type": "case-study", "question": "Design a design system from scratch for a large organization."},
+        {"difficulty": "basic", "type": "behavioral", "question": "How do you handle feedback and criticism on your design work?"}
+      ]
+    }
+  ]
+}

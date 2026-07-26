@@ -1,0 +1,24 @@
+{
+  "reports": [
+    {
+      "type": "Resume Analysis",
+      "score": 75,
+      "date": "2024-01-15"
+    },
+    {
+      "type": "GitHub Scan",
+      "score": 68,
+      "date": "2024-01-14"
+    },
+    {
+      "type": "LinkedIn Review",
+      "score": 72,
+      "date": "2024-01-13"
+    },
+    {
+      "type": "Interview Practice",
+      "score": 80,
+      "date": "2024-01-12"
+    }
+  ]
+}

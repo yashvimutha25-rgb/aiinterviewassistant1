@@ -1,0 +1,44 @@
+{
+  "questions": [
+    {
+      "category": "General",
+      "question": "Tell me about yourself and your background."
+    },
+    {
+      "category": "Technical",
+      "question": "What is your greatest technical strength and why?"
+    },
+    {
+      "category": "Behavioral",
+      "question": "Describe a challenging project you worked on and how you overcame obstacles."
+    },
+    {
+      "category": "Technical",
+      "question": "Explain the difference between let, const, and var in JavaScript."
+    },
+    {
+      "category": "Problem Solving",
+      "question": "How would you approach debugging a complex issue in your code?"
+    },
+    {
+      "category": "Behavioral",
+      "question": "Tell me about a time you had to work with a difficult team member."
+    },
+    {
+      "category": "Technical",
+      "question": "What is the time complexity of binary search and why?"
+    },
+    {
+      "category": "General",
+      "question": "Why are you interested in this position?"
+    },
+    {
+      "category": "Technical",
+      "question": "Explain the concept of REST APIs and their advantages."
+    },
+    {
+      "category": "Behavioral",
+      "question": "Describe a situation where you had to meet a tight deadline."
+    }
+  ]
+}

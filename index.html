@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrepStack - AI Career Operating System</title>
+  <meta name="description" content="The all-in-one AI platform to land your next offer — sharpen your resume, practice coding challenges, run mock interviews, and follow a personalized career roadmap." />
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fraunces:wght@600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+</head>
+<body>
+
+  <svg width="0" height="0" style="position:absolute;visibility:hidden;">
+    <defs>
+      <linearGradient id="signalGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#6366f1"/>
+        <stop offset="50%" stop-color="#8b5cf6"/>
+        <stop offset="100%" stop-color="#06b6d4"/>
+      </linearGradient>
+      <linearGradient id="chartGradient" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#6366f1"/>
+        <stop offset="100%" stop-color="#06b6d4"/>
+      </linearGradient>
+      <linearGradient id="areaGradient" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#6366f1" stop-opacity="0.25"/>
+        <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <div class="animated-bg"></div>
+
+  <!-- ===================== FLOATING NAVBAR ===================== -->
+  <header class="navbar floating-nav" id="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="logo">
+        <svg width="32" height="32" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="30" y="130" width="140" height="30" rx="8" fill="url(#grad1)"/>
+          <rect x="45" y="90" width="110" height="30" rx="8" fill="url(#grad1)" opacity="0.85"/>
+          <rect x="60" y="50" width="80" height="30" rx="8" fill="url(#grad1)" opacity="0.7"/>
+          <rect x="75" y="10" width="50" height="30" rx="8" fill="url(#grad1)" opacity="0.55"/>
+          <defs>
+            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#7c3aed"/>
+              <stop offset="50%" stop-color="#3b82f6"/>
+              <stop offset="100%" stop-color="#06b6d4"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        PrepStack
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#faq">FAQ</a>
+        <a href="login.html">Login</a>
+        <button class="theme-toggle" aria-label="Toggle theme">
+          <svg id="themeIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v1m0 16v1m-9-9H2m20 0h-1M5.6 5.6l.7.7m12.2 12.2l.7.7M5.6 18.4l.7-.7m12.2-12.2l.7-.7M12 7a5 5 0 100 10 5 5 0 000-10z"/></svg>
+        </button>
+        <a href="register.html" class="btn btn-primary">Get Started</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section class="hero" id="hero">
+    <div class="container hero-container">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7.91 16 4 9.27l6.91-1.01L12 2z"/></svg>
+          <span>AI-Powered Career Operating System</span>
+        </div>
+        <h1 class="hero-title">Prepare Smarter. Interview Better.</h1>
+        <p class="hero-subtitle">
+          The all-in-one AI platform to land your next offer — sharpen your resume, practice real coding challenges, run mock interviews with your AI Career Twin, and follow a personalized roadmap built around your actual skill gaps.
+        </p>
+        <div class="hero-buttons">
+          <a href="interview.html" class="btn btn-primary btn-lg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            Start AI Interview
+          </a>
+          <a href="resume.html" class="btn btn-outline btn-lg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="8 13 12 17 16 13"/></svg>
+            Analyze Resume
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Visual - Premium Chat Card -->
+      <div class="hero-visual">
+        <div class="chat-card">
+          <div class="chat-card-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="chat-title">AI Career Twin</span>
+          </div>
+          <div class="chat-body">
+            <div class="chat-bubble bot">I analyzed your profile. You're strongest in C++ and DSA. Let's work on SQL and system design.</div>
+            <div class="chat-bubble user">Sounds good! What's my Career DNA score?</div>
+            <div class="chat-bubble bot">Your Career DNA: 78/100. Strong technical foundation, improving communication. Here's your personalized roadmap...</div>
+            <div class="typing-indicator"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== COMPANY LOGOS ===================== -->
+  <section class="logos-section">
+    <div class="container">
+      <p class="logos-text">Trusted by students at top companies</p>
+      <div class="logos-grid">
+        <div class="logo-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+          <span>Google</span>
+        </div>
+        <div class="logo-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M0 0h11.377v11.372H0zM12.623 0H24v11.372H12.623zM0 12.623h11.377V24H0zM12.623 12.623H24V24H12.623z"/></svg>
+          <span>Microsoft</span>
+        </div>
+        <div class="logo-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M.045 18.02c.072-.116.187-.124.348-.022 3.636 2.29 7.594 3.437 11.87 3.437 2.852 0 5.668-.533 8.447-1.595l.315-.14c.138-.06.234-.1.293-.13.226-.088.39-.046.493.13.116.19.052.443-.193.76-.242.31-.592.706-1.048 1.187-.457.48-.962.94-1.513 1.38-.552.44-1.09.82-1.62 1.14-.53.32-1.03.56-1.5.72-.47.16-.88.24-1.24.24-.36 0-.67-.08-.94-.24-.27-.16-.44-.38-.5-.66-.06-.28-.03-.6.1-.96.13-.36.35-.77.66-1.23.31-.46.7-.96 1.17-1.5.47-.54.96-1.08 1.47-1.62.51-.54.98-1.04 1.4-1.5.42-.46.76-.86 1.02-1.2.26-.34.44-.6.54-.78.1-.18.16-.32.18-.42.02-.1.01-.2-.04-.3-.05-.1-.14-.18-.27-.24-.13-.06-.3-.1-.52-.12-.22-.02-.5-.03-.84-.03-.34 0-.74.01-1.2.03-.46.02-.97.05-1.53.1-.56.05-1.14.12-1.74.2-.6.08-1.17.18-1.7.3-.53.12-1.01.26-1.44.42-.43.16-.8.34-1.1.54-.3.2-.54.42-.72.66-.18.24-.3.5-.36.78-.06.28-.08.57-.06.87.02.3.09.58.2.84.12.26.3.48.56.66.26.18.6.32 1.02.42.42.1.92.15 1.5.15.58 0 1.24-.06 1.98-.18.74-.12 1.54-.3 2.4-.54.86-.24 1.74-.54 2.64-.9.9-.36 1.76-.78 2.58-1.26.82-.48 1.56-.99 2.22-1.53.66-.54 1.18-1.08 1.56-1.62.38-.54.6-1.02.66-1.44.06-.42.02-.78-.12-1.08-.14-.3-.38-.54-.72-.72-.34-.18-.78-.3-1.32-.36-.54-.06-1.17-.06-1.89 0-.72.06-1.5.18-2.34.36-.84.18-1.68.42-2.52.72-.84.3-1.62.66-2.34 1.08-.72.42-1.32.87-1.8 1.35-.48.48-.84.96-1.08 1.44-.24.48-.36.93-.36 1.35 0 .42.08.78.24 1.08.16.3.4.54.72.72.32.18.7.3 1.14.36.44.06.93.06 1.47 0 .54-.06 1.11-.18 1.71-.36.6-.18 1.2-.42 1.8-.72.6-.3 1.17-.66 1.71-1.08.54-.42 1.02-.87 1.44-1.35.42-.48.75-.96.99-1.44.24-.48.36-.93.36-1.35 0-.42-.08-.78-.24-1.08-.16-.3-.4-.54-.72-.72-.32-.18-.7-.3-1.14-.36-.44-.06-.93-.06-1.47 0-.54.06-1.11.18-1.71.36-.6.18-1.2.42-1.8.72-.6.3-1.17.66-1.71 1.08-.54.42-1.02.87-1.44 1.35-.42.48-.75.96-.99 1.44-.24.48-.36.93-.36 1.35 0 .42.08.78.24 1.08.16.3.4.54.72.72.32.18.7.3 1.14.36.44.06.93.06 1.47 0 .54-.06 1.11-.18 1.71-.36.6-.18 1.2-.42 1.8-.72.6-.3 1.17-.66 1.71-1.08.54-.42 1.02-.87 1.44-1.35.42-.48.75-.96.99-1.44.24-.48.36-.93.36-1.35 0-.42-.08-.78-.24-1.08-.16-.3-.4-.54-.72-.72-.32-.18-.7-.3-1.14-.36-.44-.06-.93-.06-1.47 0-.54.06-1.11.18-1.71.36-.6.18-1.2.42-1.8.72-.6.3-1.17.66-1.71 1.08-.54.42-1.02.87-1.44 1.35-.42.48-.75.96-.99 1.44-.24.48-.36.93-.36 1.35 0 .42.08.78.24 1.08.16.3.4.54.72.72.32.18.7.3 1.14.36.44.06.93.06 1.47 0 .54-.06 1.11-.18 1.71-.36.6-.18 1.2-.42 1.8-.72.6-.3 1.17-.66 1.71-1.08.54-.42 1.02-.87 1.44-1.35.42-.48.75-.96.99-1.44.24-.48.36-.93.36-1.35 0-.42-.08-.78-.24-1.08-.16-.3-.4-.54-.72-.72-.32-.18-.7-.3-1.14-.36-.44-.06-.93-.06-1.47 0z"/></svg>
+          <span>Amazon</span>
+        </div>
+        <div class="logo-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15h-2v-6h2v6zm-1-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm6 7h-2v-6h2v6zm-1-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1z"/></svg>
+          <span>Meta</span>
+        </div>
+        <div class="logo-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.21-1.96 1.07-3.11-1.05.05-2.31.71-3.06 1.56-.68.78-1.26 2.02-1.1 3.12 1.19.09 2.38-.6 3.09-1.57"/></svg>
+          <span>Apple</span>
+        </div>
+        <div class="logo-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M5.398 0c-.308.003-.598.13-.78.35-.18.22-.26.5-.24.82.01.31.13.62.35.87.22.25.5.39.82.41.31.02.62-.09.87-.31.25-.22.39-.5.41-.82.02-.31-.09-.62-.31-.87-.22-.25-.5-.39-.82-.41-.31-.02-.62.09-.87.31-.25.22-.39.5-.41.82-.02.31.09.62.31.87.22.25.5.39.82.41zm6.854 0c-.31.02-.62-.09-.87-.31-.25-.22-.39-.5-.41-.82-.02-.31.09-.62.31-.87.22-.25.5-.39.82-.41.31-.02.62.09.87.31.25.22.39.5.41.82.02.31-.09.62-.31.87-.22.25-.5.39-.82.41-.31.02-.62-.09-.87-.31-.25-.22-.39-.5-.41-.82-.02-.31.09-.62.31-.87.22-.25.5-.39.82-.41zm6.398 0c-.308.003-.598.13-.78.35-.18.22-.26.5-.24.82.01.31.13.62.35.87.22.25.5.39.82.41.31.02.62-.09.87-.31.25-.22.39-.5.41-.82.02-.31-.09-.62-.31-.87-.22-.25-.5-.39-.82-.41-.31-.02-.62.09-.87.31-.25.22-.39.5-.41.82-.02.31.09.62.31.87.22.25.5.39.82.41zm-6.398 5.398c-3.1 0-5.62 2.52-5.62 5.62 0 3.1 2.52 5.62 5.62 5.62 3.1 0 5.62-2.52 5.62-5.62 0-3.1-2.52-5.62-5.62-5.62zm0 9.24c-1.98 0-3.62-1.61-3.62-3.62 0-1.98 1.61-3.62 3.62-3.62 1.98 0 3.62 1.61 3.62 3.62 0 1.98-1.61 3.62-3.62 3.62z"/></svg>
+          <span>Netflix</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURES SECTION ===================== -->
+  <section class="features section-padding" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Features</span>
+        <h2>Everything You Need to Get Placed</h2>
+        <p>One intelligent platform to analyze, practice, and improve — powered by AI.</p>
+      </div>
+
+      <div class="grid grid-4">
+        <div class="card feature-card" data-animate>
+          <div class="feature-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="8 13 12 17 16 13"/></svg>
+          </div>
+          <h3>AI Resume Analyzer</h3>
+          <p>Get instant feedback on your resume with AI-powered suggestions for improvement.</p>
+        </div>
+
+        <div class="card feature-card" data-animate>
+          <div class="feature-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6a2 2 0 0 1 2-2h1l7 2 7-2h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M8 12h8"/><path d="M8 16h8"/></svg>
+          </div>
+          <h3>ATS Score Optimizer</h3>
+          <p>Maximize your resume's compatibility with applicant tracking systems.</p>
+        </div>
+
+        <div class="card feature-card" data-animate>
+          <div class="feature-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-5-4v-2a10 10 0 0 1 0-8 10 10 0 0 1 2.5-3.5 10 10 0 0 1 7.5-2.5c2.5.5 4.5 2.5 5.5 4.5a10 10 0 0 1 2.5 3.5v4c0 1.5 0 5-5 4-2.5.5-5 .5-7.5 0"/></svg>
+          </div>
+          <h3>GitHub Analysis</h3>
+          <p>Analyze your GitHub profile and get a strength score with improvement tips.</p>
+        </div>
+
+        <div class="card feature-card" data-animate>
+          <div class="feature-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg>
+          </div>
+          <h3>LinkedIn Analysis</h3>
+          <p>Optimize your LinkedIn profile with AI-powered recommendations.</p>
+        </div>
+
+        <div class="card feature-card" data-animate>
+          <div class="feature-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-2-2h-2l-3-3H8L5 6H3a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1v6h2v-6h6v6h2v-6h1a2 2 0 0 0 2-2z"/></svg>
+          </div>
+          <h3>Job Match</h3>
+          <p>Paste any job description and see how well your resume matches the requirements.</p>
+        </div>
+
+        <div class="card feature-card" data-animate>
+          <div class="feature-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 20h4M12 4l6 6-6 6-6-6z"/></svg>
+          </div>
+          <h3>Coding Practice</h3>
+          <p>Practice coding problems with AI-powered hints and solutions.</p>
+        </div>
+
+        <div class="card feature-card" data-animate>
+          <div class="feature-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7.91 16 4 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <h3>Career Roadmap</h3>
+          <p>Get a personalized learning roadmap based on your skill gaps.</p>
+        </div>
+
+        <div class="card feature-card" data-animate>
+          <div class="feature-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></svg>
+          </div>
+          <h3>AI Interview</h3>
+          <p>Practice with your AI Career Twin using speech-to-text and text-to-speech.</p>
+        </div>
+
+        <div class="card feature-card" data-animate>
+          <div class="feature-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="8 13 12 17 16 13"/></svg>
+          </div>
+          <h3>Interview Reports</h3>
+          <p>Get detailed feedback on your interview performance with actionable insights.</p>
+        </div>
+
+        <div class="card feature-card" data-animate>
+          <div class="feature-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12l1.5-1.5 3 3 5-5 4 4 5-5 3 3v5a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/></svg>
+          </div>
+          <h3>Recruiter Insights</h3>
+          <p>See yourself through a recruiter's eyes with hiring probability and missing skills.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WORKFLOW SECTION ===================== -->
+  <section class="workflow section-padding" id="workflow">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Workflow</span>
+        <h2>Your Career Journey</h2>
+        <p>From profile to placement — a complete AI-guided journey.</p>
+      </div>
+
+      <div class="workflow-container">
+        <div class="workflow-step" data-animate style="margin-bottom: 24px;">
+          <div class="workflow-number">1</div>
+          <div class="workflow-content">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            <h3>Upload Resume</h3>
+            <p>Upload your resume and get instant analysis.</p>
+          </div>
+        </div>
+        <div class="workflow-step" data-animate style="margin-bottom: 24px;">
+          <div class="workflow-number">2</div>
+          <div class="workflow-content">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            <h3>AI Analysis</h3>
+            <p>AI analyzes your skills and experience.</p>
+          </div>
+        </div>
+        <div class="workflow-step" data-animate style="margin-bottom: 24px;">
+          <div class="workflow-number">3</div>
+          <div class="workflow-content">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M3 6a2 2 0 0 1 2-2h1l7 2 7-2h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+            <h3>ATS Optimization</h3>
+            <p>Get your resume optimized for ATS systems.</p>
+          </div>
+        </div>
+        <div class="workflow-step" data-animate style="margin-bottom: 24px;">
+          <div class="workflow-number">4</div>
+          <div class="workflow-content">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M12 20v-6M12 8V4M4 12h6m4 0h6"/></svg>
+            <h3>Skill Gap Detection</h3>
+            <p>Identify and close your skill gaps.</p>
+          </div>
+        </div>
+        <div class="workflow-step" data-animate style="margin-bottom: 24px;">
+          <div class="workflow-number">5</div>
+          <div class="workflow-content">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-2-2h-2l-3-3H8L5 6H3a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1v6h2v-6h6v6h2v-6h1a2 2 0 0 0 2-2z"/></svg>
+            <h3>Job Match</h3>
+            <p>Find jobs that match your profile.</p>
+          </div>
+        </div>
+        <div class="workflow-step" data-animate>
+          <div class="workflow-number">6</div>
+          <div class="workflow-content">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/></svg>
+            <h3>AI Interview</h3>
+            <p>Practice with your AI Career Twin.</p>
+          </div>
+        </div>
+        <div class="workflow-step" data-animate>
+          <div class="workflow-number">7</div>
+          <div class="workflow-content">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            <h3>Career Report</h3>
+            <p>Get your final career report and insights.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DASHBOARD PREVIEW ===================== -->
+  <section class="dashboard-preview section-padding" id="dashboard">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Dashboard</span>
+        <h2>Your Career Command Center</h2>
+        <p>Track your progress with real-time analytics and insights.</p>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="card dashboard-card" data-animate>
+          <div class="dashboard-card-header">
+            <h3>Career DNA</h3>
+          </div>
+          <div class="signal-ring signal-ring-mini" style="margin:0 auto;">
+            <svg viewBox="0 0 100 100">
+              <circle class="ring-bg" cx="50" cy="50" r="42"/>
+              <circle class="ring-active" cx="50" cy="50" r="42" stroke-dasharray="264" stroke-dashoffset="58"/>
+            </svg>
+            <div class="signal-ring-text">78<span class="signal-ring-label">SCORE</span></div>
+          </div>
+        </div>
+
+        <div class="card dashboard-card" data-animate>
+          <div class="dashboard-card-header">
+            <h3>ATS Score</h3>
+          </div>
+          <div class="signal-ring signal-ring-mini" style="margin:0 auto;">
+            <svg viewBox="0 0 100 100">
+              <circle class="ring-bg" cx="50" cy="50" r="42"/>
+              <circle class="ring-active" cx="50" cy="50" r="42" stroke-dasharray="264" stroke-dashoffset="48"/>
+            </svg>
+            <div class="signal-ring-text">82<span class="signal-ring-label">SCORE</span></div>
+          </div>
+        </div>
+
+        <div class="card dashboard-card" data-animate>
+          <div class="dashboard-card-header">
+            <h3>Interview Ready</h3>
+          </div>
+          <div class="signal-ring signal-ring-mini" style="margin:0 auto;">
+            <svg viewBox="0 0 100 100">
+              <circle class="ring-bg" cx="50" cy="50" r="42"/>
+              <circle class="ring-active" cx="50" cy="50" r="42" stroke-dasharray="264" stroke-dashoffset="92"/>
+            </svg>
+            <div class="signal-ring-text">65<span class="signal-ring-label">SCORE</span></div>
+          </div>
+        </div>
+
+        <div class="card dashboard-card" data-animate>
+          <div class="dashboard-card-header">
+            <h3>Job Match</h3>
+          </div>
+          <div class="signal-ring signal-ring-mini" style="margin:0 auto;">
+            <svg viewBox="0 0 100 100">
+              <circle class="ring-bg" cx="50" cy="50" r="42"/>
+              <circle class="ring-active" cx="50" cy="50" r="42" stroke-dasharray="264" stroke-dashoffset="24"/>
+            </svg>
+            <div class="signal-ring-text">91<span class="signal-ring-label">SCORE</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ANALYTICS SECTION ===================== -->
+  <section class="analytics section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Analytics</span>
+        <h2>Your Progress at a Glance</h2>
+        <p>Track your career growth with detailed analytics.</p>
+      </div>
+
+      <div class="analytics-grid">
+        <div class="card analytics-card" data-animate>
+          <h3>Resume Growth</h3>
+          <div class="chart-container">
+            <svg viewBox="0 0 200 100" class="line-chart">
+              <defs>
+                <linearGradient id="lineGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#6366f1" stop-opacity="0.25"/>
+                  <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path class="area" d="M0 80 Q25 60 50 70 Q75 40 100 50 Q125 20 150 35 Q175 10 200 20 L200 100 L0 100 Z" fill="url(#lineGrad)"/>
+              <path d="M0 80 Q25 60 50 70 Q75 40 100 50 Q125 20 150 35 Q175 10 200 20" stroke="#6366f1" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+              <circle cx="200" cy="20" r="4" fill="#6366f1" stroke="#fff" stroke-width="2"/>
+            </svg>
+          </div>
+        </div>
+        <div class="card analytics-card" data-animate>
+          <h3>Interview Progress</h3>
+          <div class="chart-container" style="display:flex;align-items:center;justify-content:center;">
+            <svg viewBox="0 0 120 120" width="120" height="120" class="donut-chart">
+              <circle class="donut-bg" cx="60" cy="60" r="45"/>
+              <circle class="donut-fill" cx="60" cy="60" r="45" stroke-dasharray="283" stroke-dashoffset="113" transform="rotate(-90 60 60)" stroke="#6366f1"/>
+              <text x="60" y="55" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="24" font-weight="700" fill="#1e293b">60%</text>
+              <text x="60" y="75" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#94a3b8">PROGRESS</text>
+            </svg>
+          </div>
+        </div>
+        <div class="card analytics-card" data-animate>
+          <h3>Skill Progress</h3>
+          <div class="progress-chart" style="padding:12px 0;">
+            <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--text-muted);margin-bottom:4px;"><span>Coding</span><span>85%</span></div>
+            <div class="pbar"><div class="pbar-track"><div class="pbar-fill" style="width:85%;"></div></div></div>
+            <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--text-muted);margin-bottom:4px;margin-top:12px;"><span>System Design</span><span>62%</span></div>
+            <div class="pbar"><div class="pbar-track"><div class="pbar-fill" style="width:62%;"></div></div></div>
+            <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--text-muted);margin-bottom:4px;margin-top:12px;"><span>Communication</span><span>74%</span></div>
+            <div class="pbar"><div class="pbar-track"><div class="pbar-fill" style="width:74%;"></div></div></div>
+          </div>
+        </div>
+        <div class="card analytics-card" data-animate>
+          <h3>Success Rate</h3>
+          <div class="chart-container">
+            <svg viewBox="0 0 200 100" class="bar-chart">
+              <rect x="10" y="60" width="22" height="35" fill="#6366f1" rx="4" opacity="0.8"/>
+              <rect x="42" y="45" width="22" height="50" fill="#7c3aed" rx="4" opacity="0.8"/>
+              <rect x="74" y="55" width="22" height="40" fill="#6366f1" rx="4" opacity="0.8"/>
+              <rect x="106" y="30" width="22" height="65" fill="#06b6d4" rx="4" opacity="0.8"/>
+              <rect x="138" y="50" width="22" height="45" fill="#6366f1" rx="4" opacity="0.8"/>
+              <rect x="170" y="20" width="22" height="75" fill="#7c3aed" rx="4" opacity="0.8"/>
+              <text x="21" y="100" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="#94a3b8">Jan</text>
+              <text x="53" y="100" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="#94a3b8">Feb</text>
+              <text x="85" y="100" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="#94a3b8">Mar</text>
+              <text x="117" y="100" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="#94a3b8">Apr</text>
+              <text x="149" y="100" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="#94a3b8">May</text>
+              <text x="181" y="100" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="#94a3b8">Jun</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ SECTION ===================== -->
+  <section class="faq section-padding" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">FAQ</span>
+        <h2>Frequently Asked Questions</h2>
+        <p>Everything you need to know about PrepStack.</p>
+      </div>
+
+      <div class="faq-container">
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            <svg class="faq-question-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            <span>What is PrepStack?</span>
+            <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+          </button>
+          <div class="faq-answer"><div>
+            PrepStack is an all-in-one AI career operating system that helps you sharpen your resume, practice coding challenges, run mock interviews with your AI Career Twin, and follow a personalized roadmap built around your actual skill gaps.
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            <svg class="faq-question-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/></svg>
+            <span>How does the AI Interview work?</span>
+            <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+          </button>
+          <div class="faq-answer"><div>
+            Our AI Career Twin conducts mock interviews using speech-to-text and text-to-speech technology. It asks you real interview questions and provides personalized feedback on your responses.
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            <svg class="faq-question-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <span>Is my data secure?</span>
+            <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+          </button>
+          <div class="faq-answer"><div>
+            Yes, your data is stored locally in your browser's localStorage. We never send your personal information to our servers. Your privacy is our top priority.
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            <svg class="faq-question-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+            <span>Can I use it for free?</span>
+            <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+          </button>
+          <div class="faq-answer"><div>
+            Yes, PrepStack is completely free to use. All features including resume analysis, ATS scoring, coding practice, mock interviews, and career insights are available at no cost.
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA SECTION ===================== -->
+  <section class="cta section-padding">
+    <div class="container cta-container">
+      <h2>Ready to Accelerate Your Career?</h2>
+      <p>Join 1,000+ students who are already landing offers with PrepStack.</p>
+      <div class="cta-buttons">
+        <a href="interview.html" class="btn btn-primary btn-lg">Start Free Interview</a>
+        <a href="resume.html" class="btn btn-outline btn-lg">Analyze Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <svg width="32" height="32" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="30" y="130" width="140" height="30" rx="8" fill="url(#grad2)"/>
+              <rect x="45" y="90" width="110" height="30" rx="8" fill="url(#grad2)" opacity="0.85"/>
+              <rect x="60" y="50" width="80" height="30" rx="8" fill="url(#grad2)" opacity="0.7"/>
+              <rect x="75" y="10" width="50" height="30" rx="8" fill="url(#grad2)" opacity="0.55"/>
+              <defs>
+                <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#7c3aed"/>
+                  <stop offset="50%" stop-color="#3b82f6"/>
+                  <stop offset="100%" stop-color="#06b6d4"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            PrepStack
+          </div>
+          <p>Your AI Career Operating System. From resume to offer letter — personalized AI-powered career preparation for students.</p>
+          <div class="social-links">
+            <a href="#" aria-label="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-5-4v-2a10 10 0 0 1 0-8 10 10 0 0 1 2.5-3.5 10 10 0 0 1 7.5-2.5c2.5.5 4.5 2.5 5.5 4.5a10 10 0 0 1 2.5 3.5v4c0 1.5 0 5-5 4-2.5.5-5 .5-7.5 0"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 0 8 6 6 0 0 1 0-8z"/><path d="M8 16V8"/><path d="M12 16V8"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4S15 .5 9 5s-8 13-8 13h18"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#workflow">Workflow</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="#">Pricing</a>
+        </div>
+
+        <div class="footer-links">
+          <h4>Resources</h4>
+          <a href="resume.html">Resume Analyzer</a>
+          <a href="interview.html">AI Interview</a>
+          <a href="github.html">GitHub Analysis</a>
+          <a href="#">Blog</a>
+        </div>
+
+        <div class="footer-links">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Contact</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 PrepStack. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    // FAQ Toggle
+    function toggleFAQ(button) {
+      const answer = button.nextElementSibling;
+      const isOpen = answer.style.maxHeight && answer.style.maxHeight !== '0px';
+
+      if (isOpen) {
+        answer.style.maxHeight = '0';
+        button.classList.remove('active');
+      } else {
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        button.classList.add('active');
+      }
+    }
+
+    // Initialize FAQ
+    document.addEventListener('DOMContentLoaded', function() {
+      const faqAnswers = document.querySelectorAll('.faq-answer');
+      faqAnswers.forEach(answer => {
+        answer.style.maxHeight = '0';
+        answer.style.overflow = 'hidden';
+        answer.style.transition = 'max-height 0.3s ease';
+      });
+
+      // Scroll animation
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('animate');
+          }
+        });
+      }, { threshold: 0.1 });
+
+      document.querySelectorAll('[data-animate]').forEach(el => {
+        observer.observe(el);
+      });
+
+      // Navbar scroll effect
+      const navbar = document.getElementById('navbar');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 20) {
+          navbar.classList.add('scrolled');
+        } else {
+          navbar.classList.remove('scrolled');
+        }
+      });
+
+      // Animate signal rings on scroll
+      const signalRings = document.querySelectorAll('.signal-ring .ring-active');
+      const ringObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.strokeDashoffset = entry.target.getAttribute('data-target') || entry.target.getAttribute('stroke-dashoffset');
+          }
+        });
+      }, { threshold: 0.3 });
+
+      signalRings.forEach(ring => {
+        // Store target offset
+        const currentOffset = ring.getAttribute('stroke-dashoffset');
+        ring.setAttribute('data-target', currentOffset);
+        // Reset to full circle initially for animation
+        ring.style.strokeDashoffset = ring.getAttribute('stroke-dasharray');
+        ringObserver.observe(ring);
+      });
+    });
+  </script>
+</body>
+</html>

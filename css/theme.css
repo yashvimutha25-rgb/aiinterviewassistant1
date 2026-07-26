@@ -1,0 +1,410 @@
+/* =========================================================
+   PrepStack - THEME SYSTEM
+   Warm brown/cream light mode & espresso dark mode
+   Premium SaaS design with CSS variables
+   ========================================================= */
+
+/* ============= PREMIUM TYPOGRAPHY ============= */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ============= LIGHT MODE (Warm Brown & Cream) ============= */
+:root {
+  /* Warm Brown Brand Colors */
+  --primary: #8B5E3C;
+  --primary-dark: #6D4A2E;
+  --primary-light: #F5E6D3;
+  --primary-gradient: linear-gradient(135deg, #8B5E3C 0%, #A67C52 50%, #C49A6C 100%);
+  --primary-gradient-soft: linear-gradient(135deg, #F5E6D3 0%, #E8D4BE 50%, #F0E0CC 100%);
+  
+  /* Caramel/Tan Accent */
+  --accent: #D4A574;
+  --accent-light: #F0E0CC;
+  --accent-dark: #B8956A;
+  
+  /* Warm Off-White Backgrounds */
+  --bg: #FAF8F5;
+  --bg-secondary: #F5F0E8;
+  --bg-card: #FFFFFF;
+  --bg-glass: rgba(255, 255, 255, 0.9);
+  --bg-glass-border: rgba(139, 94, 60, 0.1);
+  
+  /* Warm Text Colors */
+  --text: #2C1810;
+  --text-secondary: #6B5B4F;
+  --text-muted: #9B8B7A;
+  
+  /* Warm Borders & Shadows */
+  --border: rgba(139, 94, 60, 0.12);
+  --shadow-sm: 0 1px 3px rgba(139, 94, 60, 0.06);
+  --shadow-md: 0 4px 20px rgba(139, 94, 60, 0.08);
+  --shadow-lg: 0 8px 40px rgba(139, 94, 60, 0.12);
+  --shadow-xl: 0 16px 60px rgba(139, 94, 60, 0.15);
+  --glass-shadow: 0 8px 32px rgba(139, 94, 60, 0.08);
+  
+  /* Status Colors (Warm Tones) */
+  --success: #4A7C59;
+  --warning: #D4A574;
+  --danger: #B85450;
+  --info: #6B8E9F;
+  
+  /* Sizing */
+  --radius-sm: 8px;
+  --radius: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  
+  /* Transitions */
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* Font weights */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-extrabold: 800;
+}
+
+/* ============= DARK MODE (Deep Espresso Brown) ============= */
+[data-theme="dark"] {
+  /* Deep Espresso Brand Colors */
+  --primary: #D4A574;
+  --primary-dark: #B8956A;
+  --primary-light: #4A3728;
+  --primary-gradient: linear-gradient(135deg, #D4A574 0%, #C49A6C 50%, #A67C52 100%);
+  --primary-gradient-soft: linear-gradient(135deg, #4A3728 0%, #3D2E20 50%, #2C1810 100%);
+  
+  /* Caramel/Tan Accent (Same for consistency) */
+  --accent: #D4A574;
+  --accent-light: #4A3728;
+  --accent-dark: #B8956A;
+  
+  /* Deep Espresso Backgrounds */
+  --bg: #1E1410;
+  --bg-secondary: #2C1810;
+  --bg-card: #3D2E20;
+  --bg-glass: rgba(45, 30, 20, 0.9);
+  --bg-glass-border: rgba(212, 165, 116, 0.15);
+  
+  /* Light Text on Dark */
+  --text: #F5E6D3;
+  --text-secondary: #D4C4B0;
+  --text-muted: #A89880;
+  
+  /* Warm Borders & Shadows (Dark) */
+  --border: rgba(212, 165, 116, 0.15);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 16px 60px rgba(0, 0, 0, 0.6);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  
+  /* Status Colors (Adjusted for dark mode) */
+  --success: #6B9E7A;
+  --warning: #D4A574;
+  --danger: #D47470;
+  --info: #8BAEBF;
+}
+
+/* ============= SYSTEM THEME (Follows OS Preference) ============= */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    /* Deep Espresso Brand Colors */
+    --primary: #D4A574;
+    --primary-dark: #B8956A;
+    --primary-light: #4A3728;
+    --primary-gradient: linear-gradient(135deg, #D4A574 0%, #C49A6C 50%, #A67C52 100%);
+    --primary-gradient-soft: linear-gradient(135deg, #4A3728 0%, #3D2E20 50%, #2C1810 100%);
+    
+    /* Caramel/Tan Accent */
+    --accent: #D4A574;
+    --accent-light: #4A3728;
+    --accent-dark: #B8956A;
+    
+    /* Deep Espresso Backgrounds */
+    --bg: #1E1410;
+    --bg-secondary: #2C1810;
+    --bg-card: #3D2E20;
+    --bg-glass: rgba(45, 30, 20, 0.9);
+    --bg-glass-border: rgba(212, 165, 116, 0.15);
+    
+    /* Light Text on Dark */
+    --text: #F5E6D3;
+    --text-secondary: #D4C4B0;
+    --text-muted: #A89880;
+    
+    /* Warm Borders & Shadows (Dark) */
+    --border: rgba(212, 165, 116, 0.15);
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.5);
+    --shadow-xl: 0 16px 60px rgba(0, 0, 0, 0.6);
+    --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    
+    /* Status Colors (Adjusted for dark mode) */
+    --success: #6B9E7A;
+    --warning: #D4A574;
+    --danger: #D47470;
+    --info: #8BAEBF;
+  }
+}
+
+/* ============= PREMIUM TYPOGRAPHY ============= */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+/* ============= ENHANCED BACKGROUND ============= */
+.animated-bg {
+  background: linear-gradient(135deg, #FAF8F5 0%, #F5F0E8 50%, #F0E8DC 100%);
+}
+
+[data-theme="dark"] .animated-bg {
+  background: linear-gradient(135deg, #1E1410 0%, #2C1810 50%, #3D2E20 100%);
+}
+
+@media (prefers-color-scheme: dark) {
+  .animated-bg {
+    background: linear-gradient(135deg, #1E1410 0%, #2C1810 50%, #3D2E20 100%);
+  }
+}
+
+.animated-bg::before {
+  background: 
+    radial-gradient(circle at 20% 80%, rgba(212, 165, 116, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(139, 94, 60, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 40% 40%, rgba(166, 124, 82, 0.06) 0%, transparent 50%);
+}
+
+[data-theme="dark"] .animated-bg::before {
+  background: 
+    radial-gradient(circle at 20% 80%, rgba(212, 165, 116, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(180, 140, 100, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 40% 40%, rgba(160, 120, 80, 0.08) 0%, transparent 50%);
+}
+
+@media (prefers-color-scheme: dark) {
+  .animated-bg::before {
+    background: 
+      radial-gradient(circle at 20% 80%, rgba(212, 165, 116, 0.15) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, rgba(180, 140, 100, 0.1) 0%, transparent 50%),
+      radial-gradient(circle at 40% 40%, rgba(160, 120, 80, 0.08) 0%, transparent 50%);
+  }
+}
+
+/* ============= ENHANCED BUTTONS ============= */
+.btn-primary {
+  background: var(--primary-gradient);
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(139, 94, 60, 0.25);
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(139, 94, 60, 0.35);
+}
+
+.btn-secondary {
+  background: var(--bg-card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-secondary:hover {
+  border-color: var(--primary);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+  font-weight: 600;
+}
+
+.btn-outline:hover {
+  background: var(--primary);
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(139, 94, 60, 0.25);
+}
+
+/* ============= ENHANCED CARDS ============= */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(139, 94, 60, 0.2);
+}
+
+/* ============= ENHANCED PROGRESS BARS ============= */
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: var(--bg-secondary);
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--primary-gradient);
+  border-radius: 20px;
+  transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  box-shadow: 0 2px 8px rgba(139, 94, 60, 0.3);
+}
+
+.progress-fill::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ============= ENHANCED SCORE CIRCLES ============= */
+.ats-circle {
+  box-shadow: 0 8px 24px rgba(139, 94, 60, 0.2);
+}
+
+/* ============= ENHANCED SIDEBAR ============= */
+.sidebar {
+  background: var(--bg-glass);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-right: 1px solid var(--border);
+}
+
+.sidebar-nav a:hover {
+  background: var(--primary-light);
+  color: var(--primary);
+  transform: translateX(4px);
+  border-color: var(--border);
+}
+
+.sidebar-nav a.active {
+  background: var(--primary-gradient);
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(139, 94, 60, 0.25);
+  border: 1px solid rgba(139, 94, 60, 0.3);
+}
+
+/* ============= ENHANCED TOASTS ============= */
+.toast {
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border);
+}
+
+.toast-success {
+  background: rgba(74, 124, 89, 0.95);
+  color: #fff;
+}
+
+.toast-error {
+  background: rgba(184, 84, 80, 0.95);
+  color: #fff;
+}
+
+.toast-info {
+  background: rgba(107, 142, 159, 0.95);
+  color: #fff;
+}
+
+.toast-warning {
+  background: rgba(212, 165, 116, 0.95);
+  color: #fff;
+}
+
+/* ============= ENHANCED INPUTS ============= */
+.card input[type="text"],
+.card input[type="email"],
+.card input[type="password"],
+.card textarea {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--text);
+  transition: var(--transition);
+}
+
+.card input:focus,
+.card textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(139, 94, 60, 0.1);
+  outline: none;
+}
+
+/* ============= SMOOTH TRANSITIONS ============= */
+* {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+/* ============= ACCESSIBILITY ============= */
+*:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* ============= LOADING STATES ============= */
+.loading-spinner {
+  border: 3px solid var(--border);
+  border-top-color: var(--primary);
+}
+
+.skeleton {
+  background: linear-gradient(90deg, var(--border) 25%, transparent 50%, var(--border) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-sm);
+}
+
+/* ============= RESPONSIVE ============= */
+@media (max-width: 768px) {
+  .card {
+    padding: 20px;
+  }
+  
+  h1 { font-size: 28px; }
+  h2 { font-size: 24px; }
+  h3 { font-size: 20px; }
+}

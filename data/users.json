@@ -1,0 +1,50 @@
+{
+  "users": [
+    {
+      "name": "Demo User",
+      "email": "demo@interviewverse.ai",
+      "password": "demo123",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "resume": {
+        "skills": ["JavaScript", "Python", "React", "Node.js"],
+        "projects": ["E-commerce platform", "ML sentiment analysis"],
+        "education": ["B.Tech CSE"],
+        "experience": "Intern at TechCorp",
+        "atsScore": 75,
+        "atsSuggestions": ["Add more keywords"]
+      },
+      "github": {
+        "username": "demouser",
+        "repoCount": 12,
+        "languages": ["JavaScript", "Python", "TypeScript"],
+        "score": 70,
+        "feedback": ["Add more repositories"]
+      },
+      "linkedin": {
+        "headline": "Aspiring Software Engineer",
+        "skills": ["JavaScript", "Python", "React"],
+        "score": 65,
+        "feedback": ["Add more skills"]
+      },
+      "jobMatch": {
+        "matchPercent": 80,
+        "matchedSkills": ["JavaScript", "React"],
+        "missingSkills": ["Python"]
+      },
+      "interview": {
+        "totalQuestions": 10,
+        "answered": 7,
+        "score": 78,
+        "strengths": ["Technical knowledge"],
+        "weaknesses": ["Communication"]
+      },
+      "reports": [
+        {
+          "type": "Resume Analysis",
+          "score": 75,
+          "timestamp": "2024-01-15T10:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}

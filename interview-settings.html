@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interview Settings - PrepStack</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fraunces:wght@600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+
+  <div class="app-layout">
+    <aside class="sidebar">
+      <a href="index.html" class="sidebar-logo">
+        <svg width="28" height="28" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="30" y="130" width="140" height="30" rx="8" fill="url(#grad1)"/><rect x="45" y="90" width="110" height="30" rx="8" fill="url(#grad1)" opacity="0.85"/><rect x="60" y="50" width="80" height="30" rx="8" fill="url(#grad1)" opacity="0.7"/><rect x="75" y="10" width="50" height="30" rx="8" fill="url(#grad1)" opacity="0.55"/>
+        PrepStack
+      </a>
+      <button class="theme-toggle" style="background:none;border:none;padding:12px 14px;border-radius:var(--radius);font-size:14px;cursor:pointer;display:flex;align-items:center;gap:10px;color:var(--text-secondary);transition:var(--transition);margin-bottom:8px;width:100%;">Theme</button>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="resume.html">Resume Lab</a>
+        <a href="github.html">GitHub Scanner</a>
+        <a href="linkedin.html">LinkedIn Optimizer</a>
+        <a href="job-description.html">Job Match Analyzer</a>
+        <a href="interview.html">Interview Arena</a>
+        <a href="question-bank.html">Question Bank</a>
+        <a href="chatbot.html">AI Assistant</a>
+        <a href="report.html">Career Report</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+      <a href="login.html" class="sidebar-logout">Logout</a>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="menu-toggle" id="sidebarToggle">☰</button>
+        <h1>Interview Settings</h1>
+        <div class="profile-menu-container">
+          <button class="profile-menu-toggle" id="profileMenuToggle" title="Profile Menu">⋮</button>
+          <div class="profile-menu" id="profileMenu">
+            <div class="profile-menu-header">
+              <div class="profile-avatar" id="profileAvatar">U</div>
+              <div class="profile-info">
+                <div class="profile-name" id="profileName">User</div>
+                <div class="profile-email" id="profileEmail">user@example.com</div>
+              </div>
+            </div>
+            <div class="profile-menu-section">
+              <div class="profile-menu-section-title">Account</div>
+              <a href="dashboard.html" class="menu-item" data-href="dashboard.html"><span class="menu-item-icon">👤</span><span class="menu-item-text">My Profile</span></a>
+              <a href="settings.html" class="menu-item" data-href="settings.html"><span class="menu-item-icon">✏️</span><span class="menu-item-text">Edit Profile</span></a>
+            </div>
+            <div class="profile-menu-section">
+              <div class="profile-menu-section-title">Career</div>
+              <a href="resume.html" class="menu-item" data-href="resume.html"><span class="menu-item-icon">📄</span><span class="menu-item-text">Resume</span></a>
+              <a href="linkedin.html" class="menu-item" data-href="linkedin.html"><span class="menu-item-icon">💼</span><span class="menu-item-text">LinkedIn</span></a>
+              <a href="github.html" class="menu-item" data-href="github.html"><span class="menu-item-icon">💻</span><span class="menu-item-text">GitHub</span></a>
+            </div>
+            <div class="profile-menu-section">
+              <div class="profile-menu-section-title">Interview Setup</div>
+              <a href="interview-settings.html" class="menu-item" data-href="interview-settings.html"><span class="menu-item-icon">🎤</span><span class="menu-item-text">AI Interview Settings</span></a>
+            </div>
+            <div class="profile-menu-section">
+              <a href="#" class="menu-item" id="themeToggle"><span class="menu-item-icon">🌓</span><span class="menu-item-text">Theme</span></a>
+            </div>
+            <div class="profile-menu-section">
+              <button class="menu-item menu-item-danger" id="logoutBtn"><span class="menu-item-icon">🚪</span><span class="menu-item-text">Logout</span></button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="grid grid-2">
+        <!-- Interviewer Personality -->
+        <div class="card">
+          <h3>AI Interviewer Personality</h3>
+          <p class="card-subtitle">Choose your AI interviewer's personality and voice.</p>
+
+          <div class="personality-grid" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:16px;">
+            <div class="personality-card" data-personality="professional-male" style="padding:16px;border:2px solid var(--border);border-radius:var(--radius);cursor:pointer;transition:var(--transition);">
+              <div style="font-size:32px;margin-bottom:8px;">👨‍💼</div>
+              <h4 style="font-size:14px;margin-bottom:4px;">Professional Male</h4>
+              <p style="font-size:12px;color:var(--text-secondary);">Formal, authoritative</p>
+            </div>
+            <div class="personality-card" data-personality="professional-female" style="padding:16px;border:2px solid var(--border);border-radius:var(--radius);cursor:pointer;transition:var(--transition);">
+              <div style="font-size:32px;margin-bottom:8px;">👩‍💼</div>
+              <h4 style="font-size:14px;margin-bottom:4px;">Professional Female</h4>
+              <p style="font-size:12px;color:var(--text-secondary);">Polite, professional</p>
+            </div>
+            <div class="personality-card" data-personality="friendly-coach" style="padding:16px;border:2px solid var(--border);border-radius:var(--radius);cursor:pointer;transition:var(--transition);">
+              <div style="font-size:32px;margin-bottom:8px;">😊</div>
+              <h4 style="font-size:14px;margin-bottom:4px;">Friendly Coach</h4>
+              <p style="font-size:12px;color:var(--text-secondary);">Encouraging, supportive</p>
+            </div>
+            <div class="personality-card" data-personality="senior-technical" style="padding:16px;border:2px solid var(--border);border-radius:var(--radius);cursor:pointer;transition:var(--transition);">
+              <div style="font-size:32px;margin-bottom:8px;">🧑‍🔬</div>
+              <h4 style="font-size:14px;margin-bottom:4px;">Senior Technical</h4>
+              <p style="font-size:12px;color:var(--text-secondary);">Deep technical focus</p>
+            </div>
+            <div class="personality-card" data-personality="hr-interviewer" style="padding:16px;border:2px solid var(--border);border-radius:var(--radius);cursor:pointer;transition:var(--transition);">
+              <div style="font-size:32px;margin-bottom:8px;">👔</div>
+              <h4 style="font-size:14px;margin-bottom:4px;">HR Interviewer</h4>
+              <p style="font-size:12px;color:var(--text-secondary);">Behavioral focus</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Device Settings -->
+        <div class="card">
+          <h3>Device Settings</h3>
+          <p class="card-subtitle">Configure your camera, microphone, and speaker.</p>
+
+          <label for="cameraSelect">Camera</label>
+          <select id="cameraSelect" style="width:100%;padding:12px;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text);margin-top:8px;">
+            <option value="">Loading cameras...</option>
+          </select>
+
+          <label for="microphoneSelect">Microphone</label>
+          <select id="microphoneSelect" style="width:100%;padding:12px;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text);margin-top:8px;">
+            <option value="">Loading microphones...</option>
+          </select>
+
+          <label for="speakerSelect">Speaker</label>
+          <select id="speakerSelect" style="width:100%;padding:12px;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text);margin-top:8px;">
+            <option value="">Loading speakers...</option>
+          </select>
+
+          <div style="margin-top:20px;">
+            <label>Audio Input Level</label>
+            <div class="audio-level-meter" style="width:100%;height:8px;background:var(--border);border-radius:20px;overflow:hidden;margin-top:8px;">
+              <div id="audioLevelBar" style="width:0%;height:100%;background:var(--primary-gradient);transition:width 0.1s;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Camera Preview -->
+        <div class="card">
+          <h3>Camera Preview</h3>
+          <div class="camera-preview" style="width:100%;aspect-ratio:16/9;background:var(--bg-secondary);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;margin-top:16px;border:1px solid var(--border);">
+            <video id="cameraPreview" style="width:100%;height:100%;object-fit:cover;border-radius:var(--radius);display:none;" playsinline muted></video>
+            <div id="cameraPlaceholder" style="text-align:center;color:var(--text-muted);">
+              <div style="font-size:48px;margin-bottom:8px;">📷</div>
+              <p>Camera preview will appear here</p>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-block" id="startPreviewBtn" style="margin-top:12px;">Start Camera Preview</button>
+        </div>
+
+        <!-- Connection & Quality -->
+        <div class="card">
+          <h3>Connection & Quality</h3>
+          
+          <div style="margin-top:16px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+              <span style="font-size:14px;font-weight:500;">Internet Connection</span>
+              <span id="connectionStatus" style="font-size:13px;color:var(--success);font-weight:600;">Excellent</span>
+            </div>
+            <div class="progress-bar" style="height:6px;">
+              <div id="connectionBar" class="progress-fill" style="width:95%;"></div>
+            </div>
+          </div>
+
+          <div style="margin-top:20px;">
+            <label style="display:flex;align-items:center;justify-content:space-between;cursor:pointer;">
+              <span style="font-size:14px;font-weight:500;">Background Blur</span>
+              <input type="checkbox" id="backgroundBlur" style="width:20px;height:20px;cursor:pointer;">
+            </label>
+            <p style="font-size:12px;color:var(--text-muted);margin-top:4px;">Blur your background if supported</p>
+          </div>
+
+          <div style="margin-top:16px;">
+            <label style="display:flex;align-items:center;justify-content:space-between;cursor:pointer;">
+              <span style="font-size:14px;font-weight:500;">Noise Suppression</span>
+              <input type="checkbox" id="noiseSuppression" checked style="width:20px;height:20px;cursor:pointer;">
+            </label>
+            <p style="font-size:12px;color:var(--text-muted);margin-top:4px;">Reduce background noise</p>
+          </div>
+        </div>
+      </section>
+
+      <div style="margin-top:24px;display:flex;gap:12px;">
+        <button class="btn btn-primary btn-lg" id="saveSettingsBtn">Save Settings</button>
+        <button class="btn btn-outline btn-lg" id="startInterviewBtn">Start Interview</button>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="js/script.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/profile-menu.js"></script>
+  <script src="js/interview-settings.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "name": "John Doe",
+  "email": "john.doe@example.com",
+  "phone": "+1 (555) 123-4567",
+  "skills": [
+    "JavaScript",
+    "Python",
+    "React",
+    "Node.js",
+    "MongoDB",
+    "Git",
+    "HTML",
+    "CSS",
+    "Communication",
+    "Problem Solving"
+  ],
+  "projects": [
+    "Built a full-stack e-commerce platform using React and Node.js",
+    "Developed a machine learning model for sentiment analysis",
+    "Created a real-time chat application with WebSocket"
+  ],
+  "education": [
+    "Bachelor of Technology in Computer Science - XYZ University (2020-2024)"
+  ],
+  "experience": "Software Engineer Intern at TechCorp (Summer 2023) - Developed RESTful APIs and improved system performance by 30%."
+}

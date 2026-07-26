@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career Report - PrepStack</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fraunces:wght@600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+</head>
+<body>
+
+  <div class="app-layout">
+    <aside class="sidebar">
+      <a href="index.html" class="sidebar-logo">
+        <svg width="28" height="28" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="30" y="130" width="140" height="30" rx="8" fill="url(#grad1)"/><rect x="45" y="90" width="110" height="30" rx="8" fill="url(#grad1)" opacity="0.85"/><rect x="60" y="50" width="80" height="30" rx="8" fill="url(#grad1)" opacity="0.7"/><rect x="75" y="10" width="50" height="30" rx="8" fill="url(#grad1)" opacity="0.55"/>
+        PrepStack
+      </a>
+      <button class="theme-toggle" style="background:none;border:none;padding:12px 14px;border-radius:var(--radius);font-size:14px;cursor:pointer;display:flex;align-items:center;gap:10px;color:var(--text-secondary);transition:var(--transition);margin-bottom:8px;width:100%;">Theme</button>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="resume.html">Resume Lab</a>
+        <a href="github.html">GitHub Scanner</a>
+        <a href="linkedin.html">LinkedIn Optimizer</a>
+        <a href="job-description.html">Job Match Analyzer</a>
+        <a href="interview.html">Interview Arena</a>
+        <a href="question-bank.html">Question Bank</a>
+        <a href="chatbot.html">AI Assistant</a>
+        <a href="report.html" class="active">Career Report</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+      <a href="login.html" class="sidebar-logout">Logout</a>
+    </aside>
+
+    <main class="main-content" id="reportContent">
+      <header class="topbar">
+        <button class="menu-toggle" id="sidebarToggle">☰</button>
+        <h1>Career Report</h1>
+        <div class="profile-menu-container">
+          <button class="profile-menu-toggle" id="profileMenuToggle" title="Profile Menu">⋮</button>
+          <div class="profile-menu" id="profileMenu">
+            <div class="profile-menu-header">
+              <div class="profile-avatar" id="profileAvatar">U</div>
+              <div class="profile-info">
+                <div class="profile-name" id="profileName">User</div>
+                <div class="profile-email" id="profileEmail">user@example.com</div>
+              </div>
+            </div>
+            <div class="profile-menu-section">
+              <div class="profile-menu-section-title">Account</div>
+              <a href="dashboard.html" class="menu-item" data-href="dashboard.html"><span class="menu-item-icon">👤</span><span class="menu-item-text">My Profile</span></a>
+              <a href="settings.html" class="menu-item" data-href="settings.html"><span class="menu-item-icon">✏️</span><span class="menu-item-text">Edit Profile</span></a>
+            </div>
+            <div class="profile-menu-section">
+              <div class="profile-menu-section-title">Career</div>
+              <a href="resume.html" class="menu-item" data-href="resume.html"><span class="menu-item-icon">📄</span><span class="menu-item-text">Resume</span></a>
+              <a href="linkedin.html" class="menu-item" data-href="linkedin.html"><span class="menu-item-icon">💼</span><span class="menu-item-text">LinkedIn</span></a>
+              <a href="github.html" class="menu-item" data-href="github.html"><span class="menu-item-icon">💻</span><span class="menu-item-text">GitHub</span></a>
+            </div>
+            <div class="profile-menu-section">
+              <div class="profile-menu-section-title">Interview Setup</div>
+              <a href="interview-settings.html" class="menu-item" data-href="interview-settings.html"><span class="menu-item-icon">🎤</span><span class="menu-item-text">AI Interview Settings</span></a>
+            </div>
+            <div class="profile-menu-section">
+              <a href="#" class="menu-item" id="themeToggle"><span class="menu-item-icon">🌓</span><span class="menu-item-text">Theme</span></a>
+            </div>
+            <div class="profile-menu-section">
+              <button class="menu-item menu-item-danger" id="logoutBtn"><span class="menu-item-icon">🚪</span><span class="menu-item-text">Logout</span></button>
+            </div>
+          </div>
+        </div>
+        <button class="btn btn-outline" id="downloadReportBtn">Export Report</button>
+      </header>
+
+      <!-- ===================== OVERALL SCORE ===================== -->
+      <section class="grid grid-4 score-cards">
+        <div class="card score-card">
+          <span class="score-icon">🏆</span>
+          <h4>Career DNA</h4>
+          <p class="score-value" id="reportOverallScore">--%</p>
+        </div>
+        <div class="card score-card">
+          <span class="score-icon">📄</span>
+          <h4>ATS Score</h4>
+          <p class="score-value" id="reportAtsScore">--%</p>
+        </div>
+        <div class="card score-card">
+          <span class="score-icon">📋</span>
+          <h4>Resume Match</h4>
+          <p class="score-value" id="reportResumeMatch">--%</p>
+        </div>
+        <div class="card score-card">
+          <span class="score-icon">🎤</span>
+          <h4>Interview Score</h4>
+          <p class="score-value" id="reportInterviewScore">--%</p>
+        </div>
+      </section>
+
+      <!-- ===================== CHART SECTION ===================== -->
+      <section class="card">
+        <h3>Performance Breakdown</h3>
+        <div class="bar-chart">
+          <div class="bar-item">
+            <span class="bar-label">Technical Knowledge</span>
+            <div class="bar-track"><div class="bar-fill" id="barTechnical"></div></div>
+            <span id="barTechnicalValue">0%</span>
+          </div>
+          <div class="bar-item">
+            <span class="bar-label">Communication</span>
+            <div class="bar-track"><div class="bar-fill" id="barCommunication"></div></div>
+            <span id="barCommunicationValue">0%</span>
+          </div>
+          <div class="bar-item">
+            <span class="bar-label">Confidence</span>
+            <div class="bar-track"><div class="bar-fill" id="barConfidence"></div></div>
+            <span id="barConfidenceValue">0%</span>
+          </div>
+          <div class="bar-item">
+            <span class="bar-label">Problem Solving</span>
+            <div class="bar-track"><div class="bar-fill" id="barProblemSolving"></div></div>
+            <span id="barProblemSolvingValue">0%</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== STRENGTHS / WEAKNESSES ===================== -->
+      <section class="grid grid-2">
+        <div class="card">
+          <h3>Strengths</h3>
+          <ul id="strengthsList" class="report-list">
+            <li>Complete a mission to see your strengths.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Weaknesses</h3>
+          <ul id="weaknessesList" class="report-list">
+            <li>Complete a mission to see areas to improve.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ===================== SUGGESTED TOPICS ===================== -->
+      <section class="card">
+        <h3>Skills to Level Up</h3>
+        <ul id="suggestedTopicsList" class="report-list">
+          <li>Complete a mission to get personalized suggestions.</li>
+        </ul>
+      </section>
+
+      <!-- ===================== RECRUITER MODE ===================== -->
+      <section class="card" style="margin-top:24px;background:linear-gradient(135deg, rgba(99,102,241,0.05) 0%, rgba(6,182,212,0.05) 100%);border:1px solid rgba(99,102,241,0.2);">
+        <h3 style="background:var(--primary-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Recruiter Control Room</h3>
+        <p class="card-subtitle">See yourself through a recruiter's eyes. This is how hiring managers evaluate candidates.</p>
+        
+        <div class="grid grid-4" style="margin-top:20px;">
+          <div class="card" style="text-align:center;background:var(--bg-glass);backdrop-filter:blur(10px);">
+            <div style="font-size:32px;margin-bottom:8px;">📊</div>
+            <h4 style="font-size:13px;color:var(--text-secondary);margin-bottom:8px;">Hiring Probability</h4>
+            <p style="font-size:24px;font-weight:800;background:var(--primary-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;" id="recruiterHiringProb">--%</p>
+          </div>
+          <div class="card" style="text-align:center;background:var(--bg-glass);backdrop-filter:blur(10px);">
+            <div style="font-size:32px;margin-bottom:8px;">📄</div>
+            <h4 style="font-size:13px;color:var(--text-secondary);margin-bottom:8px;">Resume Quality</h4>
+            <p style="font-size:24px;font-weight:800;background:var(--primary-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;" id="recruiterResumeQuality">--%</p>
+          </div>
+          <div class="card" style="text-align:center;background:var(--bg-glass);backdrop-filter:blur(10px);">
+            <div style="font-size:32px;margin-bottom:8px;">🎤</div>
+            <h4 style="font-size:13px;color:var(--text-secondary);margin-bottom:8px;">Interview Fit</h4>
+            <p style="font-size:24px;font-weight:800;background:var(--primary-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;" id="recruiterInterviewFit">--%</p>
+          </div>
+          <div class="card" style="text-align:center;background:var(--bg-glass);backdrop-filter:blur(10px);">
+            <div style="font-size:32px;margin-bottom:8px;">🎯</div>
+            <h4 style="font-size:13px;color:var(--text-secondary);margin-bottom:8px;">Technical Fit</h4>
+            <p style="font-size:24px;font-weight:800;background:var(--primary-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;" id="recruiterTechnicalFit">--%</p>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:20px;background:var(--bg-glass);backdrop-filter:blur(10px);">
+          <h4 style="margin-bottom:12px;">Recruiter Insights</h4>
+          <div id="recruiterInsights" style="font-size:13px;color:var(--text-secondary);line-height:1.8;">
+            <p>Complete your profile and take a mission to see recruiter insights.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="js/script.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/profile-menu.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/report.js"></script>
+</body>
+</html>

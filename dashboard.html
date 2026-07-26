@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - PrepStack</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fraunces:wght@600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+</head>
+<body>
+
+  <div class="animated-bg"></div>
+
+  <div class="app-layout">
+    <aside class="sidebar">
+      <a href="index.html" class="sidebar-logo">
+        <svg width="28" height="28" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="30" y="130" width="140" height="30" rx="8" fill="url(#grad1)"/>
+          <rect x="45" y="90" width="110" height="30" rx="8" fill="url(#grad1)" opacity="0.85"/>
+          <rect x="60" y="50" width="80" height="30" rx="8" fill="url(#grad1)" opacity="0.7"/>
+          <rect x="75" y="10" width="50" height="30" rx="8" fill="url(#grad1)" opacity="0.55"/>
+          <defs>
+            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#7c3aed"/>
+              <stop offset="50%" stop-color="#3b82f6"/>
+              <stop offset="100%" stop-color="#06b6d4"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        PrepStack
+      </a>
+      <button class="theme-toggle" style="background:none;border:none;padding:12px 14px;border-radius:var(--radius);font-size:14px;cursor:pointer;display:flex;align-items:center;gap:10px;color:var(--text-secondary);transition:var(--transition);margin-bottom:8px;width:100%;">Theme</button>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="resume.html">Resume Lab</a>
+        <a href="github.html">GitHub Scanner</a>
+        <a href="linkedin.html">LinkedIn Optimizer</a>
+        <a href="job-description.html">Job Match Analyzer</a>
+        <a href="interview.html">Interview Arena</a>
+        <a href="question-bank.html">Question Bank</a>
+        <a href="chatbot.html">AI Assistant</a>
+        <a href="report.html">Career Report</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+      <a href="login.html" class="sidebar-logout">Logout</a>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="menu-toggle" id="sidebarToggle">☰</button>
+        <h1>Career Command Center</h1>
+        <div class="profile-menu-container">
+          <button class="profile-menu-toggle" id="profileMenuToggle" title="Profile Menu">⋮</button>
+          <div class="profile-menu" id="profileMenu">
+            <div class="profile-menu-header">
+              <div class="profile-avatar" id="profileAvatar">U</div>
+              <div class="profile-info">
+                <div class="profile-name" id="profileName">User</div>
+                <div class="profile-email" id="profileEmail">user@example.com</div>
+              </div>
+            </div>
+            
+            <div class="profile-menu-section">
+              <div class="profile-menu-section-title">Account</div>
+              <a href="dashboard.html" class="menu-item" data-href="dashboard.html">
+                <span class="menu-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
+                <span class="menu-item-text">My Profile</span>
+              </a>
+              <a href="settings.html" class="menu-item" data-href="settings.html">
+                <span class="menu-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></span>
+                <span class="menu-item-text">Edit Profile</span>
+              </a>
+            </div>
+            
+            <div class="profile-menu-section">
+              <div class="profile-menu-section-title">Career</div>
+              <a href="resume.html" class="menu-item" data-href="resume.html">
+                <span class="menu-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
+                <span class="menu-item-text">Resume</span>
+              </a>
+              <a href="linkedin.html" class="menu-item" data-href="linkedin.html">
+                <span class="menu-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span>
+                <span class="menu-item-text">LinkedIn</span>
+              </a>
+              <a href="github.html" class="menu-item" data-href="github.html">
+                <span class="menu-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-5-4v-2a10 10 0 0 1 0-8 10 10 0 0 1 2.5-3.5 10 10 0 0 1 7.5-2.5c2.5.5 4.5 2.5 5.5 4.5a10 10 0 0 1 2.5 3.5v4c0 1.5 0 5-5 4-2.5.5-5 .5-7.5 0"/></svg></span>
+                <span class="menu-item-text">GitHub</span>
+              </a>
+              <a href="#" class="menu-item">
+                <span class="menu-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+                <span class="menu-item-text">Career Preferences</span>
+              </a>
+            </div>
+            
+            <div class="profile-menu-section">
+              <div class="profile-menu-section-title">Interview Setup</div>
+              <a href="interview-settings.html" class="menu-item" data-href="interview-settings.html">
+                <span class="menu-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg></span>
+                <span class="menu-item-text">AI Interview Settings</span>
+              </a>
+              <a href="interview-settings.html" class="menu-item" data-href="interview-settings.html">
+                <span class="menu-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 8 14 2 18 6 17 10 11 5"/><path d="M10 15l-4 4"/><path d="M21 11a5 5 0 0 1-4 3"/></svg></span>
+                <span class="menu-item-text">Voice & Avatar</span>
+              </a>
+              <a href="interview-settings.html" class="menu-item" data-href="interview-settings.html">
+                <span class="menu-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span>
+                <span class="menu-item-text">Camera & Microphone</span>
+              </a>
+            </div>
+            
+            <div class="profile-menu-section">
+              <div class="profile-menu-section-title">Preferences</div>
+              <a href="#" class="menu-item" id="themeToggle">
+                <span class="menu-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+                <span class="menu-item-text">Theme</span>
+              </a>
+              <a href="#" class="menu-item">
+                <span class="menu-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span>
+                <span class="menu-item-text">Notifications</span>
+              </a>
+              <a href="#" class="menu-item">
+                <span class="menu-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+                <span class="menu-item-text">Privacy & Security</span>
+              </a>
+            </div>
+            
+            <div class="profile-menu-section">
+              <a href="#" class="menu-item">
+                <span class="menu-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
+                <span class="menu-item-text">Help & Support</span>
+              </a>
+              <a href="#" class="menu-item">
+                <span class="menu-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg></span>
+                <span class="menu-item-text">About</span>
+              </a>
+            </div>
+            
+            <div class="profile-menu-section">
+              <button class="menu-item menu-item-danger" id="logoutBtn">
+                <span class="menu-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg></span>
+                <span class="menu-item-text">Logout</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- ===================== CAREER DNA SCORE ===================== -->
+      <section class="grid grid-4 score-cards">
+        <div class="card score-card">
+          <span class="score-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7.91 16 4 9.27l6.91-1.01L12 2z"/></svg></span>
+          <h4>Career DNA</h4>
+          <p class="score-value" id="careerDnaScore">--%</p>
+          <div class="progress-bar"><div class="progress-fill" id="careerDnaBar"></div></div>
+        </div>
+        <div class="card score-card">
+          <span class="score-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="8 13 12 17 16 13"/></svg></span>
+          <h4>ATS Score</h4>
+          <p class="score-value" id="atsScoreValue">--%</p>
+          <div class="progress-bar"><div class="progress-fill" id="atsScoreBar"></div></div>
+        </div>
+        <div class="card score-card">
+          <span class="score-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/></svg></span>
+          <h4>Interview Ready</h4>
+          <p class="score-value" id="interviewScoreValue">--%</p>
+          <div class="progress-bar"><div class="progress-fill" id="interviewScoreBar"></div></div>
+        </div>
+        <div class="card score-card">
+          <span class="score-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12l1.5-1.5 3 3 5-5 4 4 5-5 3 3v5a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/></svg></span>
+          <h4>Hiring Probability</h4>
+          <p class="score-value" id="hiringProbability">--%</p>
+          <div class="progress-bar"><div class="progress-fill" id="hiringBar"></div></div>
+        </div>
+      </section>
+
+      <!-- ===================== CAREER DNA RADAR CHART ===================== -->
+      <section class="grid grid-2 dashboard-lower">
+        <div class="card performance-card">
+          <h3>Career DNA Profile</h3>
+          <div class="ats-result">
+            <div class="ats-circle" id="careerDnaCircle" style="width:180px;height:180px;">
+              <span id="careerDnaPercentText" style="font-size:32px;">0%</span>
+            </div>
+            <div class="ats-details">
+              <h4>DNA Breakdown</h4>
+              <div class="performance-row">
+                <span>Technical</span>
+                <div class="progress-bar"><div class="progress-fill" id="dnaTechnical"></div></div>
+                <span id="dnaTechnicalValue">0%</span>
+              </div>
+              <div class="performance-row">
+                <span>Communication</span>
+                <div class="progress-bar"><div class="progress-fill" id="dnaCommunication"></div></div>
+                <span id="dnaCommunicationValue">0%</span>
+              </div>
+              <div class="performance-row">
+                <span>Confidence</span>
+                <div class="progress-bar"><div class="progress-fill" id="dnaConfidence"></div></div>
+                <span id="dnaConfidenceValue">0%</span>
+              </div>
+              <div class="performance-row">
+                <span>Problem Solving</span>
+                <div class="progress-bar"><div class="progress-fill" id="dnaProblemSolving"></div></div>
+                <span id="dnaProblemSolvingValue">0%</span>
+              </div>
+              <div class="performance-row">
+                <span>Resume Quality</span>
+                <div class="progress-bar"><div class="progress-fill" id="dnaResume"></div></div>
+                <span id="dnaResumeValue">0%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===================== RECENT REPORTS ===================== -->
+        <div class="card recent-reports-card">
+          <h3>Recent Missions</h3>
+          <ul class="reports-list" id="recentReportsList">
+            <li class="empty-state">No missions yet. Start your first AI interview!</li>
+          </ul>
+        <a href="interview-settings.html" class="btn btn-primary btn-block">Start Mission</a>
+        </div>
+      </section>
+
+      <!-- ===================== LEARNING ROADMAP ===================== -->
+      <section class="card" style="margin-top:24px;">
+        <h3>Personalized Learning Roadmap</h3>
+        <p class="card-subtitle">Based on your Career DNA analysis, here's your path to improvement.</p>
+        <div class="grid grid-3" style="margin-top:20px;">
+          <div class="card" style="background:var(--primary-gradient-soft);border:none;">
+            <h4 style="color:var(--primary);margin-bottom:12px;">Strong Skills</h4>
+            <ul id="strongTopicsList" style="list-style:none;padding:0;font-size:13px;color:var(--text);">
+              <li style="padding:6px 0;">• Complete missions to see your strengths</li>
+            </ul>
+          </div>
+          <div class="card" style="background:rgba(245,158,11,0.08);border:1px solid rgba(245,158,11,0.2);">
+            <h4 style="color:var(--warning);margin-bottom:12px;">Skills to Level Up</h4>
+            <ul id="weakTopicsList" style="list-style:none;padding:0;font-size:13px;color:var(--text);">
+              <li style="padding:6px 0;">• Complete missions to see areas to improve</li>
+            </ul>
+          </div>
+          <div class="card" style="background:rgba(6,182,212,0.08);border:1px solid rgba(6,182,212,0.2);">
+            <h4 style="color:var(--accent);margin-bottom:12px;">Recommended</h4>
+            <ul id="recommendedList" style="list-style:none;padding:0;font-size:13px;color:var(--text);">
+              <li style="padding:6px 0;">• Take a mission to get recommendations</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="js/script.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/profile-menu.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
